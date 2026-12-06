@@ -1,0 +1,1 @@
+VeronaLinux Static Site
